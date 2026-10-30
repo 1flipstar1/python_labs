@@ -1,0 +1,17 @@
+[
+  {
+    "employee": "Mira",
+    "department": "Design",
+    "level": 2
+  },
+  {
+    "employee": "Oleg",
+    "department": "Support",
+    "office": "Perm"
+  },
+  {
+    "employee": "Nina",
+    "department": "Research",
+    "level": 3
+  }
+]

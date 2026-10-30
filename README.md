@@ -4,3 +4,4 @@
 - [ЛР2 — коллекции и матрицы](src/lab02/README.md)
 - [ЛР3 — тексты и частоты слов](src/lab03/README.md)
 - [ЛР4 — файлы TXT/CSV и отчёты](src/lab04/README.md)
+- [ЛР5 — JSON и конвертации CSV/XLSX](src/lab05/README.md)

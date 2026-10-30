@@ -1,0 +1,17 @@
+[
+  {
+    "book_id": "B-104",
+    "title": "North Wind",
+    "available": "true"
+  },
+  {
+    "book_id": "B-215",
+    "title": "Small Garden",
+    "available": "false"
+  },
+  {
+    "book_id": "B-309",
+    "title": "Paper Bridge",
+    "available": "true"
+  }
+]
