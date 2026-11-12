@@ -1,0 +1,8 @@
+$ python -m src.lab06.cli_convert json2csv --in data/samples/people.json --out data/out/people.csv
+Готово: data/out/people.csv
+
+$ python -m src.lab06.cli_convert csv2json --in data/samples/people.csv --out data/out/people.json
+Готово: data/out/people.json
+
+$ python -m src.lab06.cli_convert csv2xlsx --in data/samples/people.csv --out data/out/people.xlsx
+Готово: data/out/people.xlsx

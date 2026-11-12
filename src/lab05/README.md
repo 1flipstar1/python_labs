@@ -27,12 +27,13 @@ from src.lab05.csv_xlsx import csv_to_xlsx
 csv_to_xlsx("data/samples/cities.csv", "data/out/people.xlsx")
 ```
 
-Установка зависимости и запуск из корня проекта:
+Запуск из корня проекта:
 
 ```text
-python -m pip install -r requirements.txt
 python -c "from src.lab05.csv_xlsx import csv_to_xlsx; csv_to_xlsx('data/samples/cities.csv', 'data/out/people.xlsx')"
 ```
+
+XLSX собираем через `zipfile` и XML из стандартной библиотеки, без внешних пакетов.
 
 Все файлы читаем и записываем в UTF-8. CSV поддерживает разделители `,` и `;`, пути указываем относительно корня проекта. Если исходного файла нет, возникает `FileNotFoundError`; при неподходящем расширении, пустом содержимом или неверной структуре — `ValueError`.
 

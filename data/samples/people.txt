@@ -1,0 +1,1 @@
+﻿Alice и Bob живут в городе. Alice любит Python, Bob любит Python. Python помогает учиться.

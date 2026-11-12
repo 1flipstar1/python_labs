@@ -51,6 +51,8 @@ def csv_to_json(csv_path: str, json_path: str):
         reader = csv.DictReader(file, dialect=dialect)
         if not reader.fieldnames or any(not name for name in reader.fieldnames):
             raise ValueError("CSV должен содержать заголовок")
+        if len(set(reader.fieldnames)) != len(reader.fieldnames):
+            raise ValueError("Заголовки CSV не должны повторяться")
         rows = list(reader)
         if any(None in row or any(value is None for value in row.values()) for row in rows):
             raise ValueError("Строка CSV не соответствует заголовку")

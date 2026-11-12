@@ -1,0 +1,25 @@
+$ python -m src.lab06.cli_text cat --input data/samples/people.csv
+name,age,city
+Alice,22,SPB
+Bob,25,Moscow
+Carlos,30,Kazan
+Dana,21,SPB
+Andrey,27,Novosibirsk
+
+$ python -m src.lab06.cli_text cat --input data/samples/people.csv -n
+1: name,age,city
+2: Alice,22,SPB
+3: Bob,25,Moscow
+4: Carlos,30,Kazan
+5: Dana,21,SPB
+6: Andrey,27,Novosibirsk
+
+$ python -m src.lab06.cli_text stats --input data/samples/people.txt --top 5
+Всего слов: 15
+Уникальных слов: 10
+Топ-5:
+python:3
+alice:2
+bob:2
+любит:2
+в:1

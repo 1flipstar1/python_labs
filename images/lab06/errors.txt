@@ -1,0 +1,30 @@
+$ python -m src.lab06.cli_text stats --input data/samples/people.txt --top -1
+usage: python.exe -m src.lab06.cli_text [-h] {cat,stats} ...
+python.exe -m src.lab06.cli_text: error: Количество слов не может быть отрицательным
+
+$ python -m src.lab06.cli_convert json2csv --in data/samples/people.json --out data/out/people.txt
+usage: python.exe -m src.lab06.cli_convert [-h]
+                                           {json2csv,csv2json,csv2xlsx} ...
+python.exe -m src.lab06.cli_convert: error: Ожидаются файлы с расширениями .json и .csv
+
+$ python -m src.lab06.cli_text cat --input data/samples/missing.txt
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Projects code\python_labs\src\lab06\cli_text.py", line 51, in <module>
+    main()
+    ~~~~^^
+  File "C:\Projects code\python_labs\src\lab06\cli_text.py", line 28, in main
+    raise FileNotFoundError(f"Файл не найден: {p}")
+FileNotFoundError: Файл не найден: data\samples\missing.txt
+
+$ python -m src.lab06.cli_convert csv2xlsx --in data/samples/missing.csv --out data/out/missing.xlsx
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Projects code\python_labs\src\lab06\cli_convert.py", line 45, in <module>
+    main()
+    ~~~~^^
+  File "C:\Projects code\python_labs\src\lab06\cli_convert.py", line 28, in main
+    raise FileNotFoundError(f"Файл не найден: {args.input}")
+FileNotFoundError: Файл не найден: data/samples/missing.csv
