@@ -6,3 +6,4 @@
 - [ЛР4 — файлы TXT/CSV и отчёты](src/lab04/README.md)
 - [ЛР5 — JSON и конвертации CSV/XLSX](src/lab05/README.md)
 - [ЛР6 — CLI-утилиты с argparse](src/lab06/README.md)
+- [ЛР7 — поиск, сортировка и измерение времени](src/lab07/README.md)
