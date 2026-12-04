@@ -6,7 +6,7 @@
 
 В [models.py](models.py) запись содержит ровно четыре ключа из `STUDENT_FIELDS`. Поля `fio` и `group` — непустые строки, `birthdate` — существующая дата в формате `YYYY-MM-DD` без будущих дат, `gpa` — число от 0 до 5. Значения `bool` отклоняются.
 
-`make_student` собирает словарь, а `validate_student` проверяет ключи и значения. `student_age` считает полные годы, `format_student` выводит фамилию с инициалами, группу, возраст и балл. `student_to_dict` возвращает проверенную копию, `student_from_dict` восстанавливает запись и приводит GPA к `float`.
+`make_student` собирает словарь и проверяет его через `validate_student`. `student_from_dict` проверяет входной словарь и приводит GPA к `float`. Для готовой записи `student_age` считает полные годы, `format_student` форматирует вывод, а `student_to_dict` возвращает копию.
 
 ```python
 from datetime import date
@@ -20,7 +20,7 @@ print(student_age(student, date(2026, 9, 20)))  # 19
 
 ## Задание B — запись и чтение JSON
 
-В [serialize.py](serialize.py) `students_to_json` сохраняет проверенные записи в JSON-массив, а `students_from_json` загружает их через `student_from_dict`. В режиме `strict` первая ошибочная запись вызывает `ValueError` с номером и причиной.
+В [serialize.py](serialize.py) `students_to_json` сохраняет готовые записи в JSON-массив, а `students_from_json` загружает их через `student_from_dict`. В режиме `strict` первая ошибочная запись вызывает `ValueError` с номером и причиной.
 
 ```python
 from src.lab08.serialize import students_from_json, students_to_json

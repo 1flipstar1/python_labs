@@ -43,7 +43,6 @@ def validate_student(rec: dict) -> None:
 
 def student_age(rec: dict, today: date | None = None) -> int:
     """Считаем полные годы на указанную дату."""
-    validate_student(rec)
     birth = date.fromisoformat(rec["birthdate"])
     if today is None:
         today = date.today()
@@ -74,7 +73,6 @@ def format_student(rec: dict) -> str:
 
 def student_to_dict(rec: dict) -> dict:
     """Возвращаем копию записи для сериализации."""
-    validate_student(rec)
     return rec.copy()
 
 
